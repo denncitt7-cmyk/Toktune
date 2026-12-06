@@ -9,6 +9,8 @@ Incolla un link TikTok (o condividilo dall'app) e TokTune lo trasforma in un bra
 
 [![Scarica APK](https://img.shields.io/badge/Scarica-TokTune.apk-25F4EE?style=for-the-badge&logo=android&logoColor=white)](https://github.com/denncitt7-cmyk/Toktune/releases/latest/download/TokTune.apk)
 &nbsp;
+[![Download diretto](https://img.shields.io/badge/oppure-download%20diretto-FFFFFF?style=for-the-badge)](https://github.com/denncitt7-cmyk/Toktune/raw/main/release/TokTune.apk)
+&nbsp;
 ![Android 8+](https://img.shields.io/badge/Android-8.0%2B-FE2C55?style=for-the-badge&logo=android&logoColor=white)
 &nbsp;
 ![Peso](https://img.shields.io/badge/APK-64%20KB-7B5CFF?style=for-the-badge)
@@ -34,7 +36,7 @@ Per i *suoni originali* TokTune usa come titolo la didascalia del video (senza h
 
 ## 📲 Installazione
 
-1. Scarica **[TokTune.apk](https://github.com/denncitt7-cmyk/Toktune/releases/latest/download/TokTune.apk)** dal telefono.
+1. Scarica **[TokTune.apk](https://github.com/denncitt7-cmyk/Toktune/releases/latest/download/TokTune.apk)** dal telefono (in alternativa: [download diretto](https://github.com/denncitt7-cmyk/Toktune/raw/main/release/TokTune.apk)).
 2. Aprilo e, se Android lo chiede, consenti *Installa app sconosciute* per il browser o il file manager.
 3. Al primo avvio consenti le notifiche (servono per i controlli della musica).
 

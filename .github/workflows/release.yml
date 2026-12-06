@@ -1,8 +1,12 @@
 name: Pubblica Release
 
 on:
-  push:
-    tags: ['v*']
+  workflow_dispatch:
+    inputs:
+      version:
+        description: 'Versione da pubblicare'
+        default: 'v1.0'
+        required: true
 
 permissions:
   contents: write
@@ -16,7 +20,9 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
-          gh release create "$GITHUB_REF_NAME" release/TokTune.apk \
-            --title "TokTune ${GITHUB_REF_NAME#v}" \
+          V="${{ inputs.version }}"
+          gh release create "$V" release/TokTune.apk \
+            --target "$GITHUB_SHA" \
+            --title "TokTune ${V#v}" \
             --notes-file RELEASE_NOTES.md \
             --latest
