@@ -7,7 +7,7 @@
 **Dai video TikTok alle tue orecchie.**
 Incolla un link TikTok (o condividilo dall'app) e TokTune lo trasforma in un brano da ascoltare in un player in stile Spotify, con un'interfaccia *liquid glass* leggerissima.
 
-[![Scarica APK](https://img.shields.io/badge/Scarica-TokTune.apk-25F4EE?style=for-the-badge&logo=android&logoColor=white)](https://github.com/denncitt736/TokTune/releases/latest/download/TokTune.apk)
+[![Scarica APK](https://img.shields.io/badge/Scarica-TokTune.apk-25F4EE?style=for-the-badge&logo=android&logoColor=white)](https://github.com/denncitt736/Toktune/releases/latest/download/TokTune.apk)
 &nbsp;
 ![Android 8+](https://img.shields.io/badge/Android-8.0%2B-FE2C55?style=for-the-badge&logo=android&logoColor=white)
 &nbsp;
@@ -34,7 +34,7 @@ Per i *suoni originali* TokTune usa come titolo la didascalia del video (senza h
 
 ## 📲 Installazione
 
-1. Scarica **[TokTune.apk](https://github.com/denncitt736/TokTune/releases/latest/download/TokTune.apk)** dal telefono.
+1. Scarica **[TokTune.apk](https://github.com/denncitt736/Toktune/releases/latest/download/TokTune.apk)** dal telefono.
 2. Aprilo e, se Android lo chiede, consenti *Installa app sconosciute* per il browser o il file manager.
 3. Al primo avvio consenti le notifiche (servono per i controlli della musica).
 
