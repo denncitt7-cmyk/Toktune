@@ -1,0 +1,22 @@
+name: Pubblica Release
+
+on:
+  push:
+    tags: ['v*']
+
+permissions:
+  contents: write
+
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Crea la Release con l'APK
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release create "$GITHUB_REF_NAME" release/TokTune.apk \
+            --title "TokTune ${GITHUB_REF_NAME#v}" \
+            --notes-file RELEASE_NOTES.md \
+            --latest
